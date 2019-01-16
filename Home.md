@@ -1,0 +1,1 @@
+I have created an article breifing this solution at https://josephmcmac.wordpress.com/2019/01/16/josephm-xrm-activityfileattacher
